@@ -4,10 +4,15 @@
   "locked_by": "Allen Chan",
   "approver": "allen",
   "status": "LOCKED",
-  "via": "Allen LOCK 2026-10-25 via chat t410u — both Note 2(d) employee benefits versions accepted",
+  "via": "Allen LOCK 2026-10-25 via chat t410u — both Note 2(d) employee benefits versions accepted. Allen OWN-WORDS 3 Dec 2026 (HKT): “can do lock?” / “merge?” This pin records MERGE. Public republish stays a later step.",
   "timezone": "HKT",
   "paths": [
-    "parts/05-notes/illustrative-employee-benefits-policies.md"
+    "parts/05-notes/illustrative-employee-benefits-policies.md",
+    "review/approvals/2026-10-25-note2d-employee-benefits-both-forms.json",
+    "wiki/page-sources.json",
+    "wiki/mkdocs.yml",
+    "parts/00-wiki-home.md",
+    "parts/05-notes.md"
   ],
   "forms": {
     "form_long": {
@@ -31,8 +36,9 @@
     "drop_when": "nil in both years",
     "mpf": "defined-contribution MPF only; no defined-benefit / ORSO / LSP / share-based in this common SME pack"
   },
-  "decision": "Keep existing Form Long lock and add Form Short (Bespoke) as alternate accepted form on the same page. Team may pick either. Do not invent a third. Wait for Allen MERGE GO.",
+  "decision": "Keep existing Form Long lock and add Form Short (Bespoke) as alternate accepted form on the same page. Team may pick either. Do not invent a third. Allen MERGE 2026-12-03 (HKT) makes this a live lock. Public locks republish is a later step.",
   "layout": "one file parts/05-notes/illustrative-employee-benefits-policies.md with Form Long then Form Short sections",
-  "public_republish": "do not republish; FILE ONLY until MERGE",
-  "merge": "FILE ONLY — do not merge without Allen MERGE GO"
+  "public_republish": "later step — after this pin merges; do not republish public clarity-tianshu-locks in this pin",
+  "merge": "MERGED (Allen MERGE 2026-12-03 HKT; this pin). Wording already on main since 4c73b32fb9fafaedd3f9b1571661af698d87d1ed; no separate prior squash-merge.",
+  "page_sources": "pinned: 05-notes/illustrative-employee-benefits-policies.md"
 }

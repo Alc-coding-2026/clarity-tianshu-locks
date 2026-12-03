@@ -7,8 +7,8 @@
 | | |
 | --- | --- |
 | Working bible (private) | [`Alc-coding-2026/clarity-tianshu`](https://github.com/Alc-coding-2026/clarity-tianshu) |
-| Pinned source commit | `5d544eaf549f5613d8aa7cebe9843c6d128bd160` |
-| Published | `2026-11-04T01:56:30+08:00`
+| Pinned source commit | `37836b4d5a7da318eb49511bd866358a41154ec3` |
+| Published | `2026-12-03T15:45:10+08:00`
 
 Agents and staff with GitHub access should still prefer the **private** working bible for drafts and findings. This pack is the **agreed snapshot** anyone with the link can read.
 
