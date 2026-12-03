@@ -69,4 +69,4 @@ as a going concern. Our opinion is not modified in respect of this matter.
 
 ## 中文摘要
 
-**Allen 2026-12-01（HKT）現行鎖定，已於 616b26db（PR #27）合併。公開 locks republish 為其後步驟。** 本段為路徑 B 核數師報告「與持續經營相關之重大不確定性」段（標題不是「強調事項」），置於「意見基礎」之後、「董事責任」之前。必須與路徑 B 附註 2 成對使用；附註 2 為披露本文，見 [`illustrative-going-concern-path-b.md`](../05-notes/illustrative-going-concern-path-b.md)。意見仍為無保留，並就此事項不作修訂。不得將變現基礎／撤銷登記強調事項用於路徑 B，亦不得將本 MURGC 段用於變現基礎套裝。中文為編輯繁體，非正式翻譯。
+**Allen 2026-12-01（HKT）現行鎖定，已於 616b26db（PR #27）合併。公開 locks republish 為其後步驟。** 本段為路徑 B 核數師報告「與持續經營相關之重大不確定性」段（標題不是「強調事項」），置於「意見基礎」之後、「董事責任」之前。必須與路徑 B 附註 2 成對使用；附註 2 為披露本文，見 [`illustrative-going-concern-path-b.md`](../05-notes/illustrative-going-concern-path-b.md)。意見仍為無保留，並就此事項不作修訂。不得將變現基礎／撤銷註冊強調事項用於路徑 B，亦不得將本 MURGC 段用於變現基礎套裝。中文為編輯繁體，非正式翻譯。

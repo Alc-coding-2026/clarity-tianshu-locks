@@ -1,4 +1,4 @@
-# Note 2 — Break-up basis (deregistration / cessation) / 變現基礎（撤銷登記／結業）
+# Note 2 — Break-up basis (deregistration / cessation) / 變現基礎（撤銷註冊／結業）
 
 **Allen lock 2026-09-19.** EN + 繁體中文 · short 天書 form.
 
@@ -52,7 +52,7 @@ be settled. All assets and liabilities are classified as current.
 2. 編製基準
 
 (a) 由於本公司於[結業日期]停止業務營運，且董事擬根據《香港公司條例》
-第750條向公司註冊處申請撤銷登記，本財務報表已按變現基礎編製。
+第750條向公司註冊處申請撤銷註冊，本財務報表已按變現基礎編製。
 
 在變現基礎下，資產按其估計可變現淨值列賬，負債按預期清償金額列賬。
 所有資產及負債均分類為流動項目。

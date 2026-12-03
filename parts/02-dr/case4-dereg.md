@@ -1,8 +1,11 @@
-# Directors' Report — Case 4 Deregistration / cessation / 董事報告（結業／撤銷登記）
+# Directors' Report — Case 4 Deregistration / cessation / 董事報告（結業／撤銷註冊）
 
 **Allen lock 2026-09-19.** EN + 繁體中文.
 
+**Allen lock 2026-12-03.** Term correction: official Chinese term is 撤銷註冊.
+
 **Rules**
+- Official statutory term is 撤銷註冊 (Cap. 622 s.750, Companies Registry, Form NDR1). Do not use 註銷註冊 or 撤銷登記.
 - Period ends on **cessation date**, labelled “(date of cessation of business)” / “（結業日期）”.
 - **First-period from incorporation:** use Opening A (首份 / from incorporation).
 - **Mid-life cessation:** use Opening B — actual period start; do **not** say “first report” / from incorporation unless facts match.
@@ -78,7 +81,7 @@ described in Note 2 to the financial statements.
 ```
 業務狀況
 
-本公司於[結業日期]停止業務運營，董事擬向公司註冊處申請撤銷登記。
+本公司於[結業日期]停止業務運營，董事擬向公司註冊處申請撤銷註冊。
 財務報表已按變現基礎編製，詳情載於財務報表附註2。
 ```
 
@@ -105,7 +108,7 @@ there will be no future appointments of directors.
 
 [董事姓名]
 
-基於本公司已停止業務並擬申請撤銷登記，將不會再委任董事。
+基於本公司已停止業務並擬申請撤銷註冊，將不會再委任董事。
 ```
 
 ---
@@ -130,10 +133,10 @@ preparation for its deregistration.
 ### 中文
 
 ```
-本財務報表已由[事務所]審核。由於本公司擬申請撤銷登記，將不會提呈
+本財務報表已由[事務所]審核。由於本公司擬申請撤銷註冊，將不會提呈
 續聘核數師之決議案。
 
-本董事報告為本公司就擬申請撤銷登記而編製之最後一份董事報告。
+本董事報告為本公司就擬申請撤銷註冊而編製之最後一份董事報告。
 ```
 
 ### Auditor — prior resigned; firm appointed (dereg combine)
@@ -151,9 +154,9 @@ This represents the final Directors' Report of the Company in preparation for it
 ### 中文
 
 ```
-於本[期間／年度]內，[前任核數師]辭任，[事務所]獲委任為本公司核數師。由於本公司擬申請撤銷登記，將不會提呈續聘核數師之決議案。
+於本[期間／年度]內，[前任核數師]辭任，[事務所]獲委任為本公司核數師。由於本公司擬申請撤銷註冊，將不會提呈續聘核數師之決議案。
 
-本董事報告為本公司就擬申請撤銷登記而編製之最後一份董事報告。
+本董事報告為本公司就擬申請撤銷註冊而編製之最後一份董事報告。
 ```
 
 ---

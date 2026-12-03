@@ -133,6 +133,8 @@ The two-year opening row uses the locked **Balance as at [YE]** / **於[年結�
 
 Relayed via AF/ Docx PM on 2026-10-09 (Foresee House YE2024 comparatives, incorporated 23 Oct 2021): Allen wants the share row at incorporation to read **Issuance of ordinary shares**, not "Subscribers' shares issued on incorporation". **Allen confirmed and locked EN + ZH on 2026-10-09.**
 
+Do not use the inverted label 普通股發行; the locked Chinese is 發行普通股.
+
 | EN | 中文 | When |
 | --- | --- | --- |
 | Issuance of ordinary shares | 發行普通股 | Shares issued on incorporation, in the first (incorporation) period column or its comparative |
