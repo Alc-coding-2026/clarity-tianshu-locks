@@ -12,7 +12,7 @@ Shareholder + director variants already in wiki `n02-basis-policies`; parent var
   - **(b) Form Dated** — explicit year-end calendar date (the balance sheet date written as 年月日, not the approval date). 「於[年]年[月]月[日]日，本公司之淨負債為港元[淨負債金額]元。」 / “As at [DAY] [MONTH] [YEAR], the Company had net liabilities of HK$[NET_LIABILITIES_AMOUNT].” Chinese currency is 港元…元. Paste-ready block at the end of this page. Swap only that sentence into Variant P or Variant S.
 - Single net-liabilities figure.
 - Path 0 (net assets): **delete** entire GC sub-section.
-- Path B (material external creditors unresolved): separate MURGC wording — not this page. Do not apply Form Dated from this lock to Path B.
+- Path B (material external creditors unresolved): separate pair — Note 2 + AR MURGC — see [`illustrative-going-concern-path-b.md`](./illustrative-going-concern-path-b.md) and [`../03-ar/murgc-path-b.md`](../03-ar/murgc-path-b.md) (**live Allen lock 2026-12-01 (HKT)**; merged at 616b26db (PR #27)). Do not apply Form Dated from this lock to Path B.
 
 ---
 
@@ -136,6 +136,7 @@ As at [DAY] [MONTH] [YEAR], the Company had net liabilities of HK$[NET_LIABILITI
 
 ## Related
 
+- Path B pair (live Allen lock 2026-12-01 (HKT); merged at 616b26db (PR #27)): [illustrative-going-concern-path-b.md](./illustrative-going-concern-path-b.md) · AR MURGC [../03-ar/murgc-path-b.md](../03-ar/murgc-path-b.md)
 - GC matrix: [../../wiki/docs/99-appendices/gc-reference.md](../../wiki/docs/99-appendices/gc-reference.md)
 - Fellow costs not recharged: [illustrative-fellow-costs-not-recharged.md](./illustrative-fellow-costs-not-recharged.md)
 - Holding company Note 19: [illustrative-holding-company.md](./illustrative-holding-company.md)

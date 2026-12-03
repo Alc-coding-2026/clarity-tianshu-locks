@@ -4,6 +4,8 @@
 
 **Allen lock 2026-10-25 (HKT)** via chat **t410u** — **both** forms below are accepted and locked. Neither is must-only. Team may pick **Form Long** or **Form Short**. Do not invent a third.
 
+**Allen MERGE 2026-12-03 (HKT) — live lock.** Public locks republish is a later step. / **現行鎖定。** 公開 locks republish 為其後步驟。
+
 **Letter / assembly (Allen lock 2026-10-12):** **Bold** heading. Letter is **sequential among live policies** on that pack. When the normal active set is present, this module usually lands as **Note 2(d) Employee benefits**. **One** lettered heading covers both Retirement benefits (MPF) and Short-term employee benefits — do **not** split into separate letters for short-term vs retirement. Sub-headings under the lettered heading have no separate letters. Form Short keeps the same single heading with no sub-heads.
 
 **Rules**

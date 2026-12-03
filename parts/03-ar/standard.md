@@ -13,7 +13,7 @@
 | --- | --- | --- |
 | Framework full name | House QCAC / older 天書 form below | **Locked 2026-10-10** — see [`../00-house/framework-name.md`](../00-house/framework-name.md). |
 | ZH full AR | Locked 繁體 below | Allen locked with EN 2026-10-10. |
-| MURGC EOM / Path B | **Out of this shell** | Unmodified with material uncertainty related to going concern is a separate module — not invented here. Path A (LOS in Note 2 only) uses **this same shell** with no AR wording change. |
+| MURGC EOM / Path B | **Out of this shell** | Separate module: [`murgc-path-b.md`](./murgc-path-b.md) (**live Allen lock 2026-12-01 (HKT)**; merged at 616b26db (PR #27)). Path A (LOS in Note 2 only) uses **this same shell** with no AR wording change. |
 | Cap. 622 s.407(2)/(3) "Report on Other Matters" | **Omit on clean UQ** | Present only when a QO module requires it (records / bank completeness etc.). Not on QCAC unmodified face. |
 
 ### Related locked modules
@@ -22,6 +22,7 @@
 - QO-A / B / C / D: [`qo-a-s369.md`](./qo-a-s369.md), [`qo-b-bank.md`](./qo-b-bank.md), [`qo-c-completeness.md`](./qo-c-completeness.md), [`qo-d-feupyc.md`](./qo-d-feupyc.md)
 - Period / cessation wording: [`dereg.md`](./dereg.md)
 - Break-up / dereg EOM (required when FS on break-up): [`eom-breakup-basis.md`](./eom-breakup-basis.md) — **Allen invent LOCK 2026-10-24**; FILE ONLY until MERGE GO
+- Path B MURGC (unmodified + material uncertainty related to going concern): [`murgc-path-b.md`](./murgc-path-b.md) — **live Allen lock 2026-12-01 (HKT)**; merged at 616b26db (PR #27). Pair with Note 2 [`../05-notes/illustrative-going-concern-path-b.md`](../05-notes/illustrative-going-concern-path-b.md). Still out of this clean shell. Path A still uses this shell with no AR wording change.
 
 ### Assembly / 組裝
 
@@ -288,7 +289,7 @@ QCAC house face (Clarity CPA & Co.):
 | --- | --- |
 | Qualified Opinion paragraphs | Use locked QO-A/B/C/D modules; change Opinion / Basis headings |
 | Cap. 622 s.407 Report on Other Matters | Only with applicable QO |
-| MURGC Emphasis of Matter | Separate Path B module — **not drafted here** |
+| MURGC / Path B | Separate Path B module — [`murgc-path-b.md`](./murgc-path-b.md) (**live Allen lock 2026-12-01 (HKT)**; merged at 616b26db (PR #27)); still **not drafted** in this clean shell |
 | Break-up / dereg EOM | Required when FS on break-up — [`eom-breakup-basis.md`](./eom-breakup-basis.md) (EN+ZH); Note 2 remains disclosure home; no GC contrast in EOM |
 | Engagement letter / representation letter | AUDIT MANAGER / AutoFS templates — out of 天書 AR shell |
 

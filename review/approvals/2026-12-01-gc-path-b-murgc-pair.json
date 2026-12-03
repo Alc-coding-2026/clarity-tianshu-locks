@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-01-gc-path-b-murgc-pair",
+  "date": "2026-12-01",
+  "locked_at": "2026-12-01",
+  "timezone": "HKT",
+  "locked_by": "Allen Chan",
+  "approver": "allen",
+  "status": "LOCKED",
+  "via": "Audit/天書 chat t611u / t612u — Allen OWN-WORDS ~10:23 HKT 1 Dec 2026: “Lock them” and “shown clearly how to write note 2,,,coz this is pair.” Allen said “Lock them. Merge.” Squash-merged to main as PR #27 at 616b26db0d1d645c241ce9ef1d42d56d6fc5e88c.",
+  "decision": "Lock Path B going-concern wording as a pair: Note 2 (disclosure home, write first) + auditor's-report MATERIAL UNCERTAINTY RELATED TO GOING CONCERN paragraph (not an Emphasis of Matter heading). Specimen wording is the wiki Path B blocks at main (identical to c98d26fa86c573e6f8cd0bcc6281a1a0761bee31), copied character-for-character. Reciting shareholders' letters of support on Path B Note 2 does not convert Path B into Path A. Path A remains the live lock when letters of support resolve going concern.",
+  "paths": [
+    "parts/05-notes/illustrative-going-concern-path-b.md",
+    "parts/03-ar/murgc-path-b.md",
+    "review/approvals/2026-12-01-gc-path-b-murgc-pair.json",
+    "parts/05-notes/illustrative-going-concern-path-a.md",
+    "parts/03-ar/standard.md",
+    "parts/03-ar/eom-breakup-basis.md",
+    "parts/05-notes.md",
+    "parts/00-wiki-home.md",
+    "wiki/docs/03-ar/uq-pathb.md",
+    "wiki/docs/05-notes/n02-basis-policies.md",
+    "wiki/page-sources.json"
+  ],
+  "ids": [
+    "tianshu.notes.gc.path-b.en",
+    "tianshu.notes.gc.path-b.zh",
+    "tianshu.ar.murgc.path-b.en",
+    "tianshu.ar.murgc.path-b.zh"
+  ],
+  "pair": true,
+  "note2_is_disclosure_home": true,
+  "ar_heading": {
+    "en": "MATERIAL UNCERTAINTY RELATED TO GOING CONCERN",
+    "zh": "與持續經營相關之重大不確定性",
+    "not": "Emphasis of Matter"
+  },
+  "public_republish": "later step — after this pin merges; do not republish public clarity-tianshu-locks in this pin",
+  "merge": "MERGED (PR #27; squash-merge 616b26db0d1d645c241ce9ef1d42d56d6fc5e88c)",
+  "page_sources": "pinned: 05-notes/illustrative-going-concern-path-b.md and 03-ar/murgc-path-b.md",
+  "out_of_scope": [
+    "Path A wording changes",
+    "Form Dated on Path B",
+    "director or holding-company Path B notes",
+    "a no-letter Path B note",
+    "a Note 2 net-current-liabilities sentence",
+    "break-up EOM changes",
+    "client packs",
+    "public republish"
+  ]
+}

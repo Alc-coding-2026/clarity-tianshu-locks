@@ -7,6 +7,7 @@ parts/02-dr/normal-sme-shares-draft.md
 parts/02-dr/standard.md
 parts/03-ar/dereg.md
 parts/03-ar/eom-breakup-basis.md
+parts/03-ar/murgc-path-b.md
 parts/03-ar/qo-a-s369.md
 parts/03-ar/qo-b-bank.md
 parts/03-ar/qo-b-bank-form-alt.md
@@ -37,6 +38,7 @@ parts/05-notes/illustrative-fx-policies.md
 parts/05-notes/illustrative-general-information.md
 parts/05-notes/illustrative-general-information-guarantee.md
 parts/05-notes/illustrative-going-concern-path-a.md
+parts/05-notes/illustrative-going-concern-path-b.md
 parts/05-notes/illustrative-holding-company.md
 parts/05-notes/illustrative-income-tax.md
 parts/05-notes/illustrative-inventories.md
@@ -122,3 +124,4 @@ review/approvals/2026-10-24-case4-dereg-auditor-resign-combine.json
 review/approvals/2026-10-24-note1-guarantee.json
 review/approvals/2026-10-25-note2d-employee-benefits-both-forms.json
 review/approvals/2026-10-25-share-capital-forms-abc.json
+review/approvals/2026-12-01-gc-path-b-murgc-pair.json
