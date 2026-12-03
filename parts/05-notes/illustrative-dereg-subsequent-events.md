@@ -1,4 +1,4 @@
-# Note — Events after the end of the reporting period (dereg) / 報告期結束後事項（撤銷登記）
+# Note — Events after the end of the reporting period (dereg) / 報告期結束後事項（撤銷註冊）
 
 **Allen lock 2026-09-19.** Variant **B** (Excel long form) · EN + editorial 繁體中文.
 
@@ -33,7 +33,7 @@ period that require disclosure in these financial statements.
 報告期結束後事項
 
 於報告期結束後，本公司擬根據《公司條例》（第622章）第750條向公司
-註冊處申請撤銷登記。
+註冊處申請撤銷註冊。
 
 除上述者外，於報告期結束後並無其他須於本財務報表披露之重大事項。
 ```

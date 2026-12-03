@@ -26,5 +26,6 @@
     "本財務報表已由[事務所]審核。"
   ],
   "do_not_use": "parts/02-dr/normal-sme-shares-draft.md Auditor B (AGM appointment resolution)",
-  "public_republish": "after MERGE"
+  "public_republish": "after MERGE",
+  "term_note": "Allen lock 2026-12-03 superseded the Chinese term 撤銷登記 with 撤銷註冊 (Cap. 622 s.750). Live specimens are in the parts/ pages. See review/approvals/2026-12-03-dereg-chexiao-zhuce.json."
 }

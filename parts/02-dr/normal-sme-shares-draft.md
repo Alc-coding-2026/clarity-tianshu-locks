@@ -206,6 +206,24 @@ List everyone who served during the reporting interval **or** between period/yea
 
 須列出報告期間內或由期間／年結日至報告日期任職的每位董事（包括已離任者）；不得虛構委任日期。
 
+**Allen lock 2026-11-15 — appointment / resignation date display / 委任及辭任日期顯示**
+
+Show `(appointed on [DATE])` / `（於[日期]委任）` only when the appointment falls during the reporting period, or after period end up to the date of this report. Do not show an appointment date for a director who was already in office at the start of the period. In any year after the first period, do not reprint a founding or incorporation appointment date.
+
+Show `(resigned on [DATE])` / `（於[日期]辭任）` only when the resignation falls in the same two windows. Do not list a director who left before the start of the period.
+
+In a first period from incorporation, the appointment dates do display, because they fall in that period. If a date is unknown, omit the suffix and do not invent one.
+
+This is consistent with the 18 Oct lock (show the appointment date if appointed in the year, or after year end).
+
+**中文。** 僅在委任日期落在報告期間內，或期間結束後至本報告日期止，才加註（於[日期]委任）。於期間開始時已在任的董事，不加註委任日期。首個期間之後的任何年度，不得重列成立或註冊成立時的委任日期。
+
+僅在辭任日期落在上述兩個期間內，才加註（於[日期]辭任）。不得列出在期間開始前已離任的董事。
+
+由註冊成立起計的首個期間，委任日期須予顯示，因為該等日期落在該期間內。日期不明則省略該註，不得虛構。
+
+此規則與 2026-10-18 鎖定一致（如於年內委任，或於年結日後委任，則顯示委任日期）。
+
 **Allen lock 2026-10-18 — all directors resigned, new director appointed after year end / 全體董事辭任、新董事於年結日後委任**
 
 All directors resigned, new director appointed after year end: list each director who served during the year with (resigned on [DATE]) (plus (appointed on [DATE]) if appointed in the year), then the new director with (appointed on [DATE]) even though after year end. No separate post-year-end heading. Only the director in office on the report date signs. Retirement line: AutoFS default for all cases = Articles AA (Allen 2026-10-19); Articles unknown is no longer a special gate. The locked Articles AA line is unchanged ("all directors" covers a sole post-YE director). Articles B specimen is unchanged only if Allen explicitly selected B; AutoFS must not choose B. No named-director variant.
@@ -585,7 +603,7 @@ Fact-specific; no automatic nil assertion.
     | Directors; Articles / 董事；章程 | Statutory director list s390(1). Articles retirement wording is **house conventional**. AutoFS default for all cases = Articles AA (Allen 2026-10-19); Articles unknown is no longer a special gate. Exact all-directors retire / re-elect line. Articles B is a non-default manual override only if Allen explicitly selects B; AutoFS must not choose B from Art. 20(2). / 董事名單法定；AutoFS 對所有個案預設章程分支 AA（Allen 2026-10-19）；章程不明不再是特別閘門。章程分支 B 僅在 Allen 明確選用時作人手覆寫；AutoFS 不得因第20(2)條而選 B。 |
     | Indemnity; equity-linked; management / 彌償；股票掛鈎；管理合約 | Cap. 622D ss6, 9; Cap. 622 s543. Verified-nil shells match common Clarity live reports; replace with positive modules when triggered. / 「概無」殼僅於核實後；觸發則改用正面模組。 |
     | Business review / 業務審視 | Exempt within verified reporting-exemption profile: Cap. 622 s388(3)(a). / 已核實提交報告豁免時適用。 |
-    | Auditor AGM resolution / 核數師決議 | House conventional (appointment / re-appointment / mid-year change). Not Cap. 622D core content; select from engagement facts. Dereg path remains Case 4 (no further appointment). / 實務慣用段落；撤銷登記仍用 Case 4。 |
+    | Auditor AGM resolution / 核數師決議 | House conventional (appointment / re-appointment / mid-year change). Not Cap. 622D core content; select from engagement facts. Dereg path remains Case 4 (no further appointment). / 實務慣用段落；撤銷註冊仍用 Case 4。 |
     | Other material matters / 其他重大事項 | Statutory when s390(2) applies; business-review exemption does not switch this off. / 第390(2)條仍可適用。 |
     | Acquisition-benefit arrangements; donations; resignation reasons; specified-undertaking interests / 購入獲益安排；捐款；辭任理由；指明企業利害關係 | Exempt within this verified profile: Cap. 622D ss3(3A), 4(3), 8(3), 10(7)(a). / 本適用情況獲豁免。 |
 

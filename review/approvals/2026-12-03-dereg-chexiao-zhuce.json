@@ -1,0 +1,22 @@
+{
+  "approved_by": "Allen",
+  "approval_date": "2026-12-03",
+  "user_instruction": "Lock the official Companies Ordinance Cap. 622 s.750 / Companies Registry / Form NDR1 Chinese term 撤銷註冊, replacing 撤銷登記. Do not use Mainland-style 註銷註冊. Confirm the already-locked SOCIE incorporation row Issuance of ordinary shares / 發行普通股. Do not use the inverted label 普通股發行.",
+  "scope": "Official Chinese term is 撤銷註冊 (Cap. 622 s.750, Companies Registry, Form NDR1). Do not use 註銷註冊 or 撤銷登記. English remains deregistration. SOCIE incorporation row remains Issuance of ordinary shares / 發行普通股 (Allen lock 2026-10-09). Do not use the inverted label 普通股發行. Further issues stay Allotment of ordinary shares / 配發普通股. No new SOCIE label.",
+  "files": [
+    "parts/00-wiki-home.md",
+    "parts/02-dr/case4-dereg.md",
+    "parts/02-dr/normal-sme-shares-draft.md",
+    "parts/03-ar/eom-breakup-basis.md",
+    "parts/03-ar/murgc-path-b.md",
+    "parts/04-fs/equity-movements-draft.md",
+    "parts/05-notes/illustrative-amounts-due-directors-s383.md",
+    "parts/05-notes/illustrative-commitments-events.md",
+    "parts/05-notes/illustrative-dereg-breakup-basis.md",
+    "parts/05-notes/illustrative-dereg-subsequent-events.md",
+    "parts/06-dereg.md",
+    "review/approvals/2026-10-09-socie-issuance.json",
+    "review/approvals/2026-10-24-case4-dereg-auditor-resign-combine.json"
+  ],
+  "boundary": "FILE only in this PR; no MERGE yet; no public republish. Do not merge. Do not republish public clarity-tianshu-locks. parts/03-ar/eom-breakup-basis.md stays FILE ONLY until its own MERGE GO. Historical approval specimen strings are not rewritten. Live specimens are in the parts/ pages."
+}

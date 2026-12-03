@@ -7,7 +7,7 @@ Includes OL three-band **P-20260619-01**, capital commitments, contingencies, su
 符合 SME-FRS 資格之香港私人股份有限公司；公司層面；正常年度；**持續經營**。
 
 **Not this page / 不屬本頁：** Deregistration / cessation subsequent-events Variant B and Note 2 break-up basis stay on their locked pages — cross-ref only; do not duplicate.  
-撤銷登記／結業之路徑 B 期後事項及附註2變現基礎已鎖定於他頁 — 只交叉引用，勿重複。
+撤銷註冊／結業之路徑 B 期後事項及附註2變現基礎已鎖定於他頁 — 只交叉引用，勿重複。
 
 ---
 
@@ -22,7 +22,7 @@ Includes OL three-band **P-20260619-01**, capital commitments, contingencies, su
 - Adjusting events: **adjust** amounts and update related disclosures (SME-FRS §§17.1, 17.7) — a subsequent-events paragraph alone is not enough.  
   調整事項須**調整金額**並更新相關披露 — 僅披露一段期後事項並不足夠。
 - Going-concern-changing events (§17.6) and dereg / break-up paths are **outside** these going-concern specimens.  
-  影響持續經營基礎之事項及撤銷登記／變現路徑**不屬**本頁持續經營範例範圍。
+  影響持續經營基礎之事項及撤銷註冊／變現路徑**不屬**本頁持續經營範例範圍。
 - Note numbers remain **`[N]`** placeholders until a later house-sequence lock.  
   附註編號維持 **`[N]`** 佔位，待其後編定套裝次序。
 
@@ -43,7 +43,7 @@ Includes OL three-band **P-20260619-01**, capital commitments, contingencies, su
 | **SE-D** | Subsequent events — dividend proposed | 期後事項 — 建議末期股息 | Final dividend proposed after YE (non-adjusting) |
 | **SE-M** | Subsequent events — other material non-adjusting | 期後事項 — 其他重大非調整 | Significant non-adjusting category (§§17.8–17.9) |
 | **SE-N** | Subsequent events — nil | 期後事項 — 無重大非調整 | Verified through authorisation date |
-| **SE-X** | Dereg path — do not use this page | 撤銷登記路徑 — 勿用本頁 | Use locked dereg subsequent-events B |
+| **SE-X** | Dereg path — do not use this page | 撤銷註冊路徑 — 勿用本頁 | Use locked dereg subsequent-events B |
 | **AU** | Authorisation | 批准 | Always (§17.10), even if SE-N |
 
 ---
@@ -303,7 +303,7 @@ but is not virtually certain; accordingly, no asset has been recognised.
 ## 5. Events after the end of the reporting period / 報告期結束後事項
 
 **Preferred heading** (align with locked dereg Variant B): **Events after the end of the reporting period**. “Subsequent events” remains acceptable in live packs that already use it.  
-**建議標題**（與已鎖定撤銷登記路徑 B 一致）：**報告期結束後事項**。若現行套裝已用 “Subsequent events”，仍可接受。
+**建議標題**（與已鎖定撤銷註冊路徑 B 一致）：**報告期結束後事項**。若現行套裝已用 “Subsequent events”，仍可接受。
 
 ### Guidance — adjusting vs non-adjusting / 指引 — 調整與非調整
 
@@ -315,7 +315,7 @@ but is not virtually certain; accordingly, no asset has been recognised.
 | This pack | Usually **no separate SE note** — effect is in the numbers | Use **SE-D** / **SE-M** below |
 
 Going-concern-changing events → §17.6 / GC Path or dereg pack — **not** SE-D/SE-M/SE-N.  
-影響持續經營基礎 → §17.6／持續經營路徑或撤銷登記套裝 — **不用** SE-D／SE-M／SE-N。
+影響持續經營基礎 → §17.6／持續經營路徑或撤銷註冊套裝 — **不用** SE-D／SE-M／SE-N。
 
 ---
 
@@ -409,7 +409,7 @@ Use only after reviewing the period through the **actual** authorisation date. D
 
 ---
 
-### SE-X — Deregistration / cessation path / 撤銷登記／結業路徑
+### SE-X — Deregistration / cessation path / 撤銷註冊／結業路徑
 
 **Do not draft dereg intent on this page.** When the Company ceased business and intends to apply for deregistration under Cap.622 **s.750**, use the locked specimen:
 

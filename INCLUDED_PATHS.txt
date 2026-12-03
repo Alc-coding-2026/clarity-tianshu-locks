@@ -85,6 +85,7 @@ review/approvals/2026-10-02-inventories-disclosure.json
 review/approvals/2026-10-02-investment-disclosures.json
 review/approvals/2026-10-02-normal-dr-standard.json
 review/approvals/2026-10-02-reserves.json
+review/approvals/2026-10-09-socie-issuance.json
 review/approvals/2026-10-10-ar-standard.json
 review/approvals/2026-10-10-dormant-dr.json
 review/approvals/2026-10-10-employee-benefits.json
@@ -125,3 +126,4 @@ review/approvals/2026-10-24-note1-guarantee.json
 review/approvals/2026-10-25-note2d-employee-benefits-both-forms.json
 review/approvals/2026-10-25-share-capital-forms-abc.json
 review/approvals/2026-12-01-gc-path-b-murgc-pair.json
+review/approvals/2026-12-03-dereg-chexiao-zhuce.json
